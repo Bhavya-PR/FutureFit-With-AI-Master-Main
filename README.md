@@ -29,7 +29,7 @@ An AI-powered career coaching platform built with Next.js 15.
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/futurefit-ai.git
+git clone https://github.com/Bhavya-PR/FutureFit-With-AI.git
 
 # Install dependencies
 npm install
